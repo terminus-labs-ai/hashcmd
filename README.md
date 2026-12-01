@@ -43,6 +43,7 @@ With oh-my-zsh, you can install it as a plugin instead: clone into `${ZSH_CUSTOM
 | `HASHCMD_API_KEY` | none | Bearer token. Set it only for hosted APIs. |
 | `HASHCMD_NO_THINK` | unset | `1` sends `chat_template_kwargs.enable_thinking=false`, which makes Qwen3-style local models answer without a reasoning pass. Leave it unset for hosted APIs, which can reject unknown request fields. |
 | `HASHCMD_TIMEOUT` | `30` | Seconds to wait for an answer. |
+| `HASHCMD_MAX_TOKENS` | `300` | Token budget for the answer. Raise it for reasoning models such as `gpt-oss`, which spend tokens reasoning before they answer and return nothing when the budget runs out. |
 
 The model sees your request, your OS name (`uname -s`) and the current directory path. It does not see file contents, history or environment variables.
 
